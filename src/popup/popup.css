@@ -1,0 +1,273 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 380px;
+  min-height: 500px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #0f0f1a;
+  color: #e0e0e0;
+}
+
+#app {
+  padding: 16px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.section {
+  animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h1 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #a0a0b0;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #8888a0;
+  margin-bottom: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  color: #8888a0;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+}
+
+input[type="number"],
+select {
+  background: #1a1a2e;
+  border: 1px solid #2a2a40;
+  color: #e0e0e0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="number"]:focus,
+select:focus {
+  border-color: #6c5ce7;
+}
+
+input[type="number"] {
+  flex: 1;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-primary {
+  background: #6c5ce7;
+  color: #fff;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background: #5a4bd1;
+}
+
+.btn-secondary {
+  background: #2a2a40;
+  color: #e0e0e0;
+}
+
+.btn-secondary:hover {
+  background: #3a3a50;
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  color: #8888a0;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.btn-icon:hover {
+  color: #e0e0e0;
+}
+
+.btn-row {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-row .btn-primary {
+  flex: 1;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #1a1a2e;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.card-label {
+  display: block;
+  font-size: 10px;
+  color: #8888a0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.card-value {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.chart-container {
+  background: #1a1a2e;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 16px;
+  height: 180px;
+}
+
+.chart-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.site-list {
+  margin-bottom: 16px;
+}
+
+.site-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: #1a1a2e;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.site-domain {
+  font-size: 13px;
+  font-weight: 500;
+  color: #e0e0e0;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.site-stats {
+  text-align: right;
+}
+
+.site-cost {
+  font-size: 13px;
+  font-weight: 700;
+  color: #e74c3c;
+}
+
+.site-time {
+  font-size: 11px;
+  color: #8888a0;
+}
+
+.milestones {
+  margin-top: 8px;
+}
+
+.milestone-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #1a1a2e;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.milestone-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.milestone-info {
+  flex: 1;
+}
+
+.milestone-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e0e0e0;
+}
+
+.milestone-desc {
+  font-size: 11px;
+  color: #8888a0;
+}
+
+.milestone-item.achieved {
+  border: 1px solid #2ecc71;
+}
+
+.milestone-item.achieved .milestone-title {
+  color: #2ecc71;
+}

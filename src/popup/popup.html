@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit Cost Tracker</title>
+</head>
+<body>
+  <div id="app">
+    <!-- Survey Section -->
+    <div id="survey-section" class="section hidden">
+      <h1>Welcome to Habit Cost Tracker</h1>
+      <p class="subtitle">Let's personalize your experience. How much is your time worth?</p>
+      <form id="survey-form">
+        <div class="form-group">
+          <label for="hourly-rate">Your hourly rate</label>
+          <div class="input-row">
+            <select id="currency">
+              <option value="USD">$ USD</option>
+              <option value="EUR">&euro; EUR</option>
+              <option value="GBP">&pound; GBP</option>
+              <option value="JPY">&yen; JPY</option>
+              <option value="CAD">$ CAD</option>
+              <option value="AUD">$ AUD</option>
+            </select>
+            <input type="number" id="hourly-rate" min="1" max="10000" value="25" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Start Tracking</button>
+      </form>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div id="dashboard-section" class="section hidden">
+      <div class="header">
+        <h1>Habit Cost Tracker</h1>
+        <button id="settings-btn" class="btn-icon" title="Settings">&#9881;</button>
+      </div>
+
+      <div class="summary-cards">
+        <div class="card">
+          <span class="card-label">Today's Cost</span>
+          <span id="today-cost" class="card-value">$0.00</span>
+        </div>
+        <div class="card">
+          <span class="card-label">Today's Time</span>
+          <span id="today-time" class="card-value">0m</span>
+        </div>
+        <div class="card">
+          <span class="card-label">Top Site</span>
+          <span id="top-site" class="card-value">—</span>
+        </div>
+      </div>
+
+      <div class="chart-container">
+        <canvas id="cost-chart"></canvas>
+      </div>
+
+      <div id="site-list" class="site-list">
+        <!-- Filled dynamically -->
+      </div>
+
+      <div id="milestones-section" class="milestones">
+        <h2>Milestones</h2>
+        <div id="milestone-list"></div>
+      </div>
+    </div>
+
+    <!-- Settings Section -->
+    <div id="settings-section" class="section hidden">
+      <h1>Settings</h1>
+      <form id="settings-form">
+        <div class="form-group">
+          <label for="settings-rate">Hourly rate</label>
+          <div class="input-row">
+            <select id="settings-currency">
+              <option value="USD">$ USD</option>
+              <option value="EUR">&euro; EUR</option>
+              <option value="GBP">&pound; GBP</option>
+              <option value="JPY">&yen; JPY</option>
+              <option value="CAD">$ CAD</option>
+              <option value="AUD">$ AUD</option>
+            </select>
+            <input type="number" id="settings-rate" min="1" max="10000" required />
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary">Save</button>
+          <button type="button" id="settings-back" class="btn btn-secondary">Back</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
